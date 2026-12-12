@@ -13,7 +13,6 @@
     "check-types": "tsc"
   },
   "devDependencies": {
-    "@babel/cli": "7.25.6",
     "@babel/core": "7.29.6",
     "@babel/preset-env": "7.25.4",
     "@babel/preset-react": "7.24.7",
@@ -105,10 +104,20 @@
     "js-yaml": "4.3.2",
     "brace-expansion@1": "1.1.21",
     "brace-expansion@2": "2.1.7",
-    "minimatch@9": "9.0.9",
     "nanoid": "3.3.18",
-    "fast-uri": "3.1.7",
+    "fast-uri": "3.1.9",
     "browserslist": "4.28.7",
-    "moment": "2.31.0"
+    "moment": "2.31.0",
+    "cross-spawn": "7.1.2",
+    "postcss-selector-parser": "7.1.6",
+    "terser": "5.51.3",
+    "minimatch@>=7.4": "11.0.12",
+    "glob": "14.0.6",
+    "babel-plugin-istanbul": {
+      "test-exclude": "8.0.0"
+    },
+    "flat-cache@3": {
+      "rimraf": "6.1.4"
+    }
   }
 }
